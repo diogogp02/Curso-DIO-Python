@@ -1,0 +1,251 @@
+pedido_id,data_venda,cliente_id,categoria,produto,quantidade,preco_unitario,cidade,status
+PED-0028,24/04/2025,CLI-067,Esportes,Garrafa Térmica,1,89.90,São Paulo,concluido
+PED-0064,31/01/2025,CLI-050,Beleza,Perfume Floral,1,199.00,Curitiba,concluido
+PED-0106,2025-03-18,CLI-029,Esportes,Kit Elásticos,1,64.90,Curitiba,CONCLUIDO
+PED-0033,2025-01-15,CLI-087,Eletrônicos,Fone Bluetooth,1,189.90,Belo Horizonte,Cancelado
+PED-0071,2025-02-14,CLI-085,Eletrônicos,Smartwatch,1,459.00,Rio de Janeiro,Concluído
+PED-0177,2025-06-03,CLI-001,Moda,Tênis Esportivo,4,289.90,Rio de Janeiro,cancelado
+PED-0101,2025-03-25,CLI-110,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Belo Horizonte,Concluido
+PED-0131,2025-04-15,CLI-066,Eletrônicos,Carregador Rápido,3,79.90,Belo Horizonte,concluido
+PED-0002,2025-06-24,CLI-095,Beleza,Perfume Floral,2,199.00,São Paulo,concluido
+PED-0003,2025-03-02,CLI-065,Beleza,Perfume Floral,2,199.00,Curitiba,Concluido
+PED-0144,27/01/2025,CLI-109,Esportes,Garrafa Térmica,1,89.90,Belo Horizonte,Concluido
+PED-0191,2025-01-15,CLI-037,Beleza,Kit Skincare,1,159.90,Rio de Janeiro,Concluído
+PED-0129,2025-01-28,CLI-110,Casa e Cozinha,Liquidificador,1,169.50,Rio de Janeiro,concluido
+PED-0154,2025-04-25,CLI-045,Beleza,Kit Skincare,2,159.90,Belo Horizonte,Concluído
+PED-0155,2025-03-20,CLI-026,Esportes,Tapete de Yoga,1,109.90,Belo Horizonte,Concluído
+PED-0029,2025-05-23,CLI-030,Beleza,Perfume Floral,1,199.00,Curitiba,concluido
+PED-0223,2025-06-19,CLI-078,Casa e Cozinha,Liquidificador,1,169.50,Curitiba,pendente
+PED-0016,31/05/2025,CLI-055,Beleza,Kit Skincare,1,159.90,Salvador,concluido
+PED-0137,2025-05-23,CLI-019,Esportes,Garrafa Térmica,4,89.90,Rio de Janeiro,CANCELADO
+PED-0226,2025-06-26,CLI-068,Eletrônicos,Carregador Rápido,2,79.90,Rio de Janeiro,concluido
+PED-0007,2025-01-13,CLI-094,Esportes,Kit Elásticos,1,64.90,Recife,concluido
+PED-0157,2025-05-26,CLI-088,Eletrônicos,Carregador Rápido,2,79.90,Porto Alegre,pendente
+PED-0054,2025-05-21,CLI-005,Moda,Jaqueta Corta-Vento,2,219.00,Belo Horizonte,concluido
+PED-0120,02/03/2025,CLI-037,Moda,Jaqueta Corta-Vento,3,219.00,São Paulo,Concluído
+PED-0127,2025-02-15,CLI-061,Beleza,Secador de Cabelo,1,179.90,São Paulo,Pendente
+PED-0026,2025-05-22,CLI-022,Moda,Jaqueta Corta-Vento,3,219.00,Belo Horizonte,Concluído
+PED-0150,2025-01-16,CLI-038,Moda,Mochila Urbana,1,149.90,São Paulo,CONCLUIDO
+PED-0039,2025-05-06,CLI-020,Casa e Cozinha,Liquidificador,1,169.50,São Paulo,Concluido
+PED-0030,2025-01-19,CLI-005,Moda,Tênis Esportivo,1,289.90,São Paulo, concluído 
+PED-0207,2025-01-07,CLI-042,Casa e Cozinha,Jogo de Facas,1,119.00,Curitiba,CONCLUIDO
+PED-0125,2025-04-22,CLI-095,Moda,Jaqueta Corta-Vento,1,219.00,São Paulo,Pendente
+PED-0039,2025-05-06,CLI-020,Casa e Cozinha,Liquidificador,1,169.50,São Paulo,Concluido
+PED-0224,22/03/2025,CLI-084,Esportes,Garrafa Térmica,2,89.90,Recife,Concluído
+PED-0210,2025-01-31,CLI-068,Beleza,Perfume Floral,3,199.00,Belo Horizonte,Concluido
+PED-0237,2025-02-27,CLI-105,Esportes,Tapete de Yoga,4,109.90,Belo Horizonte,CONCLUIDO
+PED-0060,01/03/2025,CLI-029,Eletrônicos,Carregador Rápido,1,79.90,Belo Horizonte,Cancelado
+PED-0044,09/03/2025,CLI-027,Moda,Tênis Esportivo,1,289.90,São Paulo,concluido
+PED-0023,2025-05-17,CLI-001,Beleza,Kit Skincare,1,159.90,São Paulo,CONCLUIDO
+PED-0098,2025-01-05,CLI-109,Esportes,Tapete de Yoga,1,109.90,Salvador,concluido
+PED-0114,2025-01-18,CLI-052,Esportes,Garrafa Térmica,2,89.90,Curitiba,concluido
+PED-0043,2025-01-12,CLI-080,Eletrônicos,Smartwatch,2,459.00,Rio de Janeiro,Concluído
+PED-0166,2025-06-14,CLI-048,Eletrônicos,Carregador Rápido,1,79.90,São Paulo,CANCELADO
+PED-0053,2025-04-21,CLI-072,Eletrônicos,Fone Bluetooth,1,189.90,Porto Alegre,pendente
+PED-0200,18/04/2025,CLI-035,Casa e Cozinha,Jogo de Facas,1,119.00,Belo Horizonte,Concluído
+PED-0088,21/04/2025,CLI-018,Esportes,Garrafa Térmica,1,89.90,Belo Horizonte,Concluído
+PED-0174,2025-02-02,CLI-109,Esportes,Garrafa Térmica,2,89.90,Rio de Janeiro,concluido
+PED-0152,25/06/2025,CLI-031,Esportes,Kit Elásticos,1,64.90,Belo Horizonte,Concluído
+PED-0063,2025-06-03,CLI-056,Moda,Jaqueta Corta-Vento,2,219.00,Belo Horizonte,Pendente
+PED-0116,09/06/2025,CLI-029,Beleza,Kit Skincare,1,159.90,Belo Horizonte,Cancelado
+PED-0145,2025-04-16,CLI-084,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Salvador,Concluído
+PED-0124,15/04/2025,CLI-035,Beleza,Secador de Cabelo,1,179.90,São Paulo,concluido
+PED-0014,2025-05-27,CLI-092,Moda,Tênis Esportivo,2,289.90,Belo Horizonte,pendente
+PED-0238,2025-04-07,CLI-031,Esportes,Garrafa Térmica,1,89.90,São Paulo,pendente
+PED-0233,2025-04-30,CLI-099,Moda,Mochila Urbana,1,149.90,Belo Horizonte,concluido
+PED-0225,2025-04-08,CLI-083,Moda,Tênis Esportivo,2,289.90,Porto Alegre,Concluido
+PED-0146,2025-06-28,CLI-051,Eletrônicos,Smartwatch,3,459.00,Porto Alegre,CONCLUIDO
+PED-0170,2025-06-22,CLI-096,Beleza,Kit Skincare,2,159.90,Curitiba,CANCELADO
+PED-0105,2025-03-04,CLI-089,Esportes,Kit Elásticos,2,64.90,Belo Horizonte,concluido
+PED-0072,03/03/2025,CLI-087,Moda,Tênis Esportivo,3,289.90,São Paulo,concluido
+PED-0059,2025-01-11,CLI-110,Esportes,Garrafa Térmica,1,89.90,Recife,Concluído
+PED-0025,2025-05-06,CLI-105,Eletrônicos,Carregador Rápido,2,79.90,São Paulo, concluído 
+PED-0034,2025-03-06,CLI-025,Casa e Cozinha,Jogo de Facas,1,119.00,Belo Horizonte,Concluído
+PED-0067,2025-03-26,CLI-052,Moda,Jaqueta Corta-Vento,1,219.00,Belo Horizonte,pendente
+PED-0024,21/03/2025,CLI-031,Eletrônicos,Fone Bluetooth,3,189.90,Recife,concluido
+PED-0139,2025-03-15,CLI-093,Moda,Jaqueta Corta-Vento,2,219.00,Rio de Janeiro,Cancelado
+PED-0015,2025-04-29,CLI-019,Moda,Tênis Esportivo,1,289.90,Rio de Janeiro,Concluído
+PED-0186,2025-05-23,CLI-093,Casa e Cozinha,Liquidificador,1,169.50,São Paulo,Concluído
+PED-0141,2025-03-25,CLI-025,Casa e Cozinha,Jogo de Facas,1,119.00,Porto Alegre,CONCLUIDO
+PED-0041,2025-05-17,CLI-021,Eletrônicos,Carregador Rápido,1,79.90,São Paulo,concluido
+PED-0051,2025-03-07,CLI-109,Eletrônicos,Fone Bluetooth,2,189.90,Porto Alegre,concluido
+PED-0084,11/04/2025,CLI-110,Esportes,Kit Elásticos,2,64.90,Rio de Janeiro,concluido
+PED-0068,24/06/2025,CLI-096,Casa e Cozinha,Jogo de Facas,2,119.00,Belo Horizonte,Cancelado
+PED-0193,2025-03-14,CLI-074,Casa e Cozinha,Liquidificador,3,169.50,Salvador,cancelado
+PED-0104,24/05/2025,CLI-002,Beleza,Perfume Floral,1,199.00,Curitiba, concluído 
+PED-0182,2025-05-04,CLI-109,Esportes,Tapete de Yoga,2,109.90,Rio de Janeiro,pendente
+PED-0077,2025-05-25,CLI-077,Moda,Mochila Urbana,2,149.90,Curitiba, concluído 
+PED-0205,2025-04-13,CLI-095,Eletrônicos,Smartwatch,1,459.00,Recife,Cancelado
+PED-0115,2025-05-26,CLI-039,Eletrônicos,Fone Bluetooth,1,189.90,Curitiba,concluido
+PED-0020,30/03/2025,CLI-015,Moda,Mochila Urbana,1,149.90,São Paulo,Concluido
+PED-0212,10/02/2025,CLI-098,Eletrônicos,Fone Bluetooth,4,189.90,Rio de Janeiro, concluído 
+PED-0090,2025-01-22,CLI-061,Eletrônicos,Carregador Rápido,1,79.90,Salvador,Concluído
+PED-0073,2025-05-03,CLI-079,Eletrônicos,Smartwatch,1,459.00,Rio de Janeiro,Concluído
+PED-0050,2025-02-24,CLI-092,Moda,Tênis Esportivo,2,289.90,Porto Alegre, concluído 
+PED-0126,2025-05-29,CLI-076,Eletrônicos,Carregador Rápido,3,79.90,Rio de Janeiro,Concluido
+PED-0199,2025-06-09,CLI-007,Eletrônicos,Smartwatch,1,459.00,Belo Horizonte,concluido
+PED-0206,2025-05-29,CLI-055,Beleza,Kit Skincare,2,159.90,Belo Horizonte,concluido
+PED-0031,2025-05-20,CLI-017,Beleza,Secador de Cabelo,1,179.90,Curitiba,cancelado
+PED-0009,2025-03-01,CLI-099,Moda,Tênis Esportivo,3,289.90,Porto Alegre,CONCLUIDO
+PED-0216,16/01/2025,CLI-048,Moda,Tênis Esportivo,2,289.90,Salvador,concluido
+PED-0195,2025-01-09,CLI-024,Moda,Jaqueta Corta-Vento,2,219.00,Recife,Concluído
+PED-0117,2025-04-21,CLI-040,Beleza,Secador de Cabelo,1,179.90,Salvador,concluido
+PED-0097,2025-01-12,CLI-045,Beleza,Kit Skincare,2,159.90,São Paulo,concluido
+PED-0222,2025-03-28,CLI-009,Moda,Tênis Esportivo,2,289.90,Belo Horizonte,Concluído
+PED-0019,2025-05-23,CLI-002,Eletrônicos,Carregador Rápido,3,79.90,Curitiba,Concluido
+PED-0004,19/04/2025,CLI-029,Esportes,Kit Elásticos,1,64.90,Porto Alegre,Concluido
+PED-0159,2025-06-19,CLI-088,Casa e Cozinha,Jogo de Facas,1,119.00,Rio de Janeiro,concluido
+PED-0143,2025-06-17,CLI-020,Esportes,Garrafa Térmica,1,89.90,Salvador,Concluído
+PED-0198,2025-03-22,CLI-093,Moda,Jaqueta Corta-Vento,2,219.00,Porto Alegre,concluido
+PED-0066,2025-06-10,CLI-041,Eletrônicos,Carregador Rápido,3,79.90,Rio de Janeiro,concluido
+PED-0190,2025-06-22,CLI-016,Esportes,Tapete de Yoga,3,109.90,Recife,CONCLUIDO
+PED-0179,2025-03-25,CLI-003,Casa e Cozinha,Liquidificador,1,169.50,Curitiba, concluído 
+PED-0218,2025-01-12,CLI-058,Beleza,Secador de Cabelo,1,179.90,Rio de Janeiro, concluído 
+PED-0185,2025-06-05,CLI-056,Eletrônicos,Carregador Rápido,1,79.90,Rio de Janeiro,CANCELADO
+PED-0156,18/03/2025,CLI-090,Moda,Tênis Esportivo,4,289.90,Rio de Janeiro,Concluído
+PED-0008,18/03/2025,CLI-107,Beleza,Kit Skincare,2,159.90,Curitiba,concluido
+PED-0056,25/05/2025,CLI-053,Beleza,Secador de Cabelo,1,179.90,Recife,Cancelado
+PED-0082,2025-05-01,CLI-054,Eletrônicos,Fone Bluetooth,3,189.90,Belo Horizonte,Concluido
+PED-0036,05/01/2025,CLI-012,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Rio de Janeiro,Cancelado
+PED-0056,25/05/2025,CLI-053,Beleza,Secador de Cabelo,1,179.90,Recife,Cancelado
+PED-0079,2025-06-14,CLI-036,Beleza,Kit Skincare,2,159.90,São Paulo,concluido
+PED-0046,2025-01-20,CLI-069,Casa e Cozinha,Jogo de Facas,1,119.00,Recife,CANCELADO
+PED-0219,2025-01-17,CLI-058,Eletrônicos,Smartwatch,4,459.00,São Paulo,concluido
+PED-0094,2025-02-12,CLI-040,Eletrônicos,Carregador Rápido,1,79.90,Belo Horizonte,concluido
+PED-0214,2025-06-10,CLI-042,Moda,Tênis Esportivo,1,289.90,Belo Horizonte,concluido
+PED-0175,2025-01-07,CLI-007,Moda,Tênis Esportivo,4,289.90,Curitiba,Concluído
+PED-0178,2025-01-30,CLI-085,Eletrônicos,Fone Bluetooth,1,189.90,Curitiba,Concluído
+PED-0057,2025-02-16,CLI-053,Eletrônicos,Fone Bluetooth,2,189.90,Belo Horizonte,pendente
+PED-0196,17/02/2025,CLI-019,Beleza,Secador de Cabelo,1,179.90,São Paulo,concluido
+PED-0136,17/03/2025,CLI-066,Moda,Mochila Urbana,3,149.90,Salvador,Concluído
+PED-0055,2025-04-05,CLI-102,Eletrônicos,Smartwatch,1,459.00,São Paulo,concluido
+PED-0234,2025-02-22,CLI-103,Beleza,Perfume Floral,3,199.00,São Paulo, concluído 
+PED-0109,2025-05-19,CLI-098,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Rio de Janeiro,Concluido
+PED-0058,2025-06-22,CLI-095,Casa e Cozinha,Liquidificador,1,169.50,Curitiba,CONCLUIDO
+PED-0040,17/01/2025,CLI-096,Moda,Tênis Esportivo,1,289.90,Belo Horizonte,pendente
+PED-0038,2025-04-28,CLI-037,Esportes,Kit Elásticos,4,64.90,Salvador,concluido
+PED-0151,2025-06-25,CLI-102,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Rio de Janeiro,CONCLUIDO
+PED-0042,2025-06-23,CLI-031,Esportes,Garrafa Térmica,4,89.90,Rio de Janeiro,concluido
+PED-0134,2025-06-12,CLI-078,Casa e Cozinha,Jogo de Facas,1,119.00,Rio de Janeiro,concluido
+PED-0187,2025-04-28,CLI-052,Esportes,Kit Elásticos,1,64.90,Belo Horizonte,concluido
+PED-0083,2025-06-29,CLI-003,Beleza,Kit Skincare,1,159.90,Recife,Concluído
+PED-0168,20/03/2025,CLI-084,Esportes,Garrafa Térmica,1,89.90,Recife,Concluído
+PED-0173,2025-06-26,CLI-048,Beleza,Secador de Cabelo,1,179.90,Belo Horizonte,Concluído
+PED-0111,2025-03-20,CLI-002,Beleza,Perfume Floral,1,199.00,Salvador,concluido
+PED-0021,2025-03-10,CLI-065,Casa e Cozinha,Jogo de Facas,3,119.00,Porto Alegre,Concluído
+PED-0109,2025-05-19,CLI-098,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Rio de Janeiro,Concluido
+PED-0214,2025-06-10,CLI-042,Moda,Tênis Esportivo,1,289.90,Belo Horizonte,concluido
+PED-0069,2025-03-20,CLI-037,Casa e Cozinha,Liquidificador,2,169.50,Rio de Janeiro,Concluído
+PED-0133,2025-05-22,CLI-017,Moda,Mochila Urbana,3,149.90,Rio de Janeiro,concluido
+PED-0229,2025-05-16,CLI-005,Moda,Jaqueta Corta-Vento,1,219.00,Belo Horizonte,concluido
+PED-0141,2025-03-25,CLI-025,Casa e Cozinha,Jogo de Facas,1,119.00,Porto Alegre,CONCLUIDO
+PED-0235,2025-04-07,CLI-071,Eletrônicos,Carregador Rápido,3,79.90,Porto Alegre,Concluído
+PED-0217,2025-06-03,CLI-065,Esportes,Tapete de Yoga,2,109.90,Recife,Concluido
+PED-0180,18/01/2025,CLI-061,Esportes,Tapete de Yoga,1,109.90,São Paulo, concluído 
+PED-0099,2025-04-29,CLI-091,Casa e Cozinha,Liquidificador,1,169.50,Rio de Janeiro,concluido
+PED-0113,2025-04-24,CLI-044,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Porto Alegre,concluido
+PED-0103,2025-02-25,CLI-046,Moda,Mochila Urbana,1,149.90,Rio de Janeiro,CANCELADO
+PED-0112,29/06/2025,CLI-017,Esportes,Garrafa Térmica,3,89.90,Rio de Janeiro, concluído 
+PED-0095,2025-04-08,CLI-051,Casa e Cozinha,Cafeteira Elétrica,2,229.90,Porto Alegre,Concluído
+PED-0136,17/03/2025,CLI-066,Moda,Mochila Urbana,3,149.90,Salvador,Concluído
+PED-0070,2025-04-25,CLI-057,Casa e Cozinha,Jogo de Facas,1,119.00,Recife,cancelado
+PED-0085,2025-02-27,CLI-063,Casa e Cozinha,Liquidificador,1,169.50,São Paulo,Concluído
+PED-0156,18/03/2025,CLI-090,Moda,Tênis Esportivo,4,289.90,Rio de Janeiro,Concluído
+PED-0194,2025-06-08,CLI-087,Beleza,Perfume Floral,2,199.00,Rio de Janeiro,Concluido
+PED-0199,2025-06-09,CLI-007,Eletrônicos,Smartwatch,1,459.00,Belo Horizonte,concluido
+PED-0049,2025-02-05,CLI-034,Eletrônicos,Fone Bluetooth,2,189.90,São Paulo,Concluído
+PED-0189,2025-04-07,CLI-104,Casa e Cozinha,Jogo de Facas,1,119.00,Recife,concluido
+PED-0197,2025-01-09,CLI-012,Beleza,Perfume Floral,1,199.00,Belo Horizonte,concluido
+PED-0122,2025-02-28,CLI-083,Casa e Cozinha,Liquidificador,3,169.50,São Paulo,concluido
+PED-0181,2025-06-08,CLI-006,Beleza,Kit Skincare,1,159.90,Salvador,concluido
+PED-0102,2025-05-27,CLI-079,Esportes,Tapete de Yoga,1,109.90,Porto Alegre,Concluído
+PED-0230,2025-06-28,CLI-099,Beleza,Perfume Floral,2,199.00,São Paulo,CONCLUIDO
+PED-0080,16/03/2025,CLI-031,Moda,Mochila Urbana,1,149.90,Rio de Janeiro,concluido
+PED-0081,2025-03-02,CLI-050,Casa e Cozinha,Jogo de Facas,1,119.00,Belo Horizonte,Concluído
+PED-0011,2025-06-25,CLI-083,Eletrônicos,Carregador Rápido,2,79.90,Rio de Janeiro,Concluído
+PED-0167,2025-05-25,CLI-042,Beleza,Perfume Floral,2,199.00,Rio de Janeiro, concluído 
+PED-0183,2025-01-20,CLI-011,Moda,Jaqueta Corta-Vento,1,219.00,São Paulo,concluido
+PED-0052,28/03/2025,CLI-099,Casa e Cozinha,Jogo de Facas,4,119.00,São Paulo,CONCLUIDO
+PED-0076,14/01/2025,CLI-072,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Porto Alegre,concluido
+PED-0010,2025-04-28,CLI-082,Moda,Tênis Esportivo,1,289.90,São Paulo,Concluído
+PED-0240,06/02/2025,CLI-098,Esportes,Tapete de Yoga,2,109.90,Recife,concluido
+PED-0239,2025-06-17,CLI-043,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Recife, concluído 
+PED-0227,2025-03-22,CLI-024,Casa e Cozinha,Liquidificador,4,169.50,Rio de Janeiro,Concluído
+PED-0047,2025-03-05,CLI-048,Moda,Tênis Esportivo,1,289.90,Rio de Janeiro,Concluído
+PED-0231,2025-03-03,CLI-057,Beleza,Kit Skincare,2,159.90,Curitiba,Concluído
+PED-0123,2025-03-21,CLI-077,Beleza,Kit Skincare,1,159.90,Belo Horizonte,Concluído
+PED-0119,2025-01-21,CLI-021,Eletrônicos,Smartwatch,1,459.00,Rio de Janeiro,Concluído
+PED-0176,23/05/2025,CLI-027,Beleza,Perfume Floral,3,199.00,São Paulo,Concluido
+PED-0045,2025-04-29,CLI-041,Eletrônicos,Fone Bluetooth,1,189.90,Salvador,Pendente
+PED-0165,2025-05-19,CLI-016,Esportes,Tapete de Yoga,2,109.90,Curitiba,concluido
+PED-0087,2025-06-10,CLI-069,Eletrônicos,Smartwatch,2,459.00,Curitiba,concluido
+PED-0209,2025-03-22,CLI-096,Moda,Tênis Esportivo,1,289.90,São Paulo, concluído 
+PED-0221,2025-03-15,CLI-050,Esportes,Tapete de Yoga,2,109.90,São Paulo,concluido
+PED-0201,2025-06-24,CLI-076,Esportes,Kit Elásticos,2,64.90,São Paulo,CONCLUIDO
+PED-0035,2025-03-06,CLI-010,Esportes,Kit Elásticos,1,64.90,Rio de Janeiro,concluido
+PED-0086,2025-06-24,CLI-103,Esportes,Kit Elásticos,1,64.90,Belo Horizonte,concluido
+PED-0149,2025-01-27,CLI-057,Casa e Cozinha,Jogo de Facas,1,119.00,São Paulo,Concluído
+PED-0027,2025-05-20,CLI-097,Casa e Cozinha,Jogo de Facas,1,119.00,Salvador,concluido
+PED-0161,2025-04-18,CLI-023,Casa e Cozinha,Cafeteira Elétrica,2,229.90,Porto Alegre,CONCLUIDO
+PED-0169,2025-05-08,CLI-015,Eletrônicos,Fone Bluetooth,3,189.90,São Paulo,CONCLUIDO
+PED-0188,07/04/2025,CLI-020,Esportes,Garrafa Térmica,1,89.90,São Paulo,CONCLUIDO
+PED-0220,12/01/2025,CLI-032,Esportes,Tapete de Yoga,1,109.90,Rio de Janeiro,CONCLUIDO
+PED-0089,2025-03-26,CLI-044,Esportes,Tapete de Yoga,2,109.90,Porto Alegre,Concluído
+PED-0211,2025-06-16,CLI-105,Casa e Cozinha,Cafeteira Elétrica,1,229.90,São Paulo,concluido
+PED-0092,10/02/2025,CLI-031,Casa e Cozinha,Liquidificador,2,169.50,Rio de Janeiro,Concluído
+PED-0236,12/02/2025,CLI-035,Esportes,Kit Elásticos,1,64.90,Belo Horizonte,pendente
+PED-0192,19/06/2025,CLI-062,Casa e Cozinha,Cafeteira Elétrica,1,229.90,Rio de Janeiro,concluido
+PED-0065,2025-05-19,CLI-088,Casa e Cozinha,Liquidificador,1,169.50,Recife,pendente
+PED-0096,29/06/2025,CLI-099,Moda,Jaqueta Corta-Vento,2,219.00,São Paulo,Pendente
+PED-0203,2025-03-08,CLI-038,Moda,Tênis Esportivo,1,289.90,Curitiba,concluido
+PED-0163,2025-03-18,CLI-096,Moda,Tênis Esportivo,1,289.90,São Paulo,Concluido
+PED-0012,30/04/2025,CLI-049,Moda,Jaqueta Corta-Vento,2,219.00,São Paulo,Concluído
+PED-0121,2025-03-10,CLI-101,Beleza,Secador de Cabelo,3,179.90,São Paulo,concluido
+PED-0100,08/06/2025,CLI-104,Beleza,Kit Skincare,1,159.90,Porto Alegre,concluido
+PED-0006,2025-01-28,CLI-012,Esportes,Garrafa Térmica,1,89.90,Belo Horizonte,Concluído
+PED-0142,2025-03-24,CLI-096,Esportes,Kit Elásticos,3,64.90,Belo Horizonte,Pendente
+PED-0208,23/04/2025,CLI-109,Eletrônicos,Fone Bluetooth,1,189.90,Belo Horizonte,concluido
+PED-0202,2025-06-04,CLI-008,Eletrônicos,Fone Bluetooth,1,189.90,São Paulo,concluido
+PED-0130,2025-04-14,CLI-105,Beleza,Perfume Floral,1,199.00,Belo Horizonte,Concluído
+PED-0140,26/04/2025,CLI-069,Esportes,Tapete de Yoga,1,109.90,Curitiba,CONCLUIDO
+PED-0213,2025-05-26,CLI-098,Beleza,Kit Skincare,2,159.90,Porto Alegre,concluido
+PED-0018,2025-06-03,CLI-009,Esportes,Tapete de Yoga,2,109.90,Belo Horizonte,Concluído
+PED-0093,2025-03-08,CLI-099,Moda,Tênis Esportivo,2,289.90,Salvador,Concluido
+PED-0135,2025-01-25,CLI-029,Eletrônicos,Smartwatch,4,459.00,Rio de Janeiro,concluido
+PED-0022,2025-06-14,CLI-065,Beleza,Perfume Floral,1,199.00,Curitiba, concluído 
+PED-0172,06/04/2025,CLI-028,Esportes,Tapete de Yoga,4,109.90,Porto Alegre,concluido
+PED-0171,2025-06-18,CLI-013,Esportes,Kit Elásticos,1,64.90,Recife,concluido
+PED-0048,18/06/2025,CLI-068,Eletrônicos,Carregador Rápido,3,79.90,Belo Horizonte,concluido
+PED-0107,2025-05-23,CLI-068,Moda,Mochila Urbana,4,149.90,Rio de Janeiro,Concluído
+PED-0147,2025-03-24,CLI-081,Esportes,Kit Elásticos,1,64.90,São Paulo,concluido
+PED-0228,06/02/2025,CLI-020,Eletrônicos,Smartwatch,3,459.00,São Paulo,Concluido
+PED-0091,2025-06-17,CLI-009,Eletrônicos,Fone Bluetooth,4,189.90,São Paulo,concluido
+PED-0158,2025-03-01,CLI-078,Moda,Tênis Esportivo,2,289.90,Rio de Janeiro,concluido
+PED-0001,2025-06-14,CLI-015,Eletrônicos,Carregador Rápido,1,79.90,São Paulo,Concluido
+PED-0110,2025-05-16,CLI-077,Moda,Tênis Esportivo,3,289.90,Belo Horizonte,CONCLUIDO
+PED-0075,2025-01-29,CLI-100,Esportes,Garrafa Térmica,1,89.90,Recife, concluído 
+PED-0037,2025-01-17,CLI-022,Esportes,Garrafa Térmica,4,89.90,São Paulo,cancelado
+PED-0184,31/05/2025,CLI-071,Moda,Mochila Urbana,4,149.90,Rio de Janeiro,CONCLUIDO
+PED-0187,2025-04-28,CLI-052,Esportes,Kit Elásticos,1,64.90,Belo Horizonte,concluido
+PED-0148,16/03/2025,CLI-030,Eletrônicos,Smartwatch,4,459.00,Curitiba,Concluido
+PED-0132,14/05/2025,CLI-047,Beleza,Kit Skincare,2,159.90,Curitiba,Concluído
+PED-0162,2025-05-10,CLI-035,Casa e Cozinha,Liquidificador,3,169.50,Recife,Pendente
+PED-0005,2025-02-11,CLI-090,Esportes,Tapete de Yoga,1,109.90,São Paulo,Concluido
+PED-0138,2025-01-19,CLI-036,Esportes,Tapete de Yoga,4,109.90,Rio de Janeiro,cancelado
+PED-0153,2025-03-08,CLI-086,Eletrônicos,Smartwatch,3,459.00,Curitiba,concluido
+PED-0128,23/04/2025,CLI-082,Esportes,Garrafa Térmica,1,89.90,Belo Horizonte,Concluído
+PED-0232,04/03/2025,CLI-040,Esportes,Garrafa Térmica,1,89.90,Recife,Pendente
+PED-0215,2025-03-13,CLI-076,Eletrônicos,Smartwatch,1,459.00,Belo Horizonte,CONCLUIDO
+PED-0029,2025-05-23,CLI-030,Beleza,Perfume Floral,1,199.00,Curitiba,concluido
+PED-0017,2025-05-08,CLI-012,Eletrônicos,Fone Bluetooth,1,189.90,São Paulo,Concluido
+PED-0118,2025-02-24,CLI-081,Casa e Cozinha,Liquidificador,2,169.50,São Paulo,concluido
+PED-0160,24/04/2025,CLI-005,Beleza,Kit Skincare,2,159.90,São Paulo,Concluído
+PED-0204,09/04/2025,CLI-069,Casa e Cozinha,Jogo de Facas,2,119.00,Curitiba,Concluído
+PED-0164,28/02/2025,CLI-087,Esportes,Kit Elásticos,1,64.90,Curitiba,concluido
+PED-0108,28/04/2025,CLI-035,Moda,Mochila Urbana,1,149.90,Curitiba,Concluído
+PED-0062,2025-01-09,CLI-015,Moda,Tênis Esportivo,2,289.90,Salvador,concluido
+PED-0013,2025-01-16,CLI-030,Eletrônicos,Smartwatch,1,459.00,São Paulo,pendente
+PED-0032,19/02/2025,CLI-013,Eletrônicos,Carregador Rápido,1,79.90,Belo Horizonte, concluído 
+PED-0078,2025-05-22,CLI-058,Casa e Cozinha,Jogo de Facas,3,119.00,Belo Horizonte,Concluido
+PED-0061,2025-03-14,CLI-045,Beleza,Kit Skincare,2,159.90,Porto Alegre,Concluído
+PED-0074,2025-06-29,CLI-050,Esportes,Tapete de Yoga,1,109.90,Rio de Janeiro,concluido
